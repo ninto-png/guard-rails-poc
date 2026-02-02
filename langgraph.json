@@ -1,0 +1,9 @@
+{
+  "$schema": "https://langchain-ai.github.io/langgraph/schemas/langgraph.config.schema.json",
+  "graphs": {
+    "phase3_guardrails_ai": "./src/guardrails_poc/phase3_guardrails_ai/graph.py:build_phase3_graph"
+  },
+  "dependencies": ["."],
+  "python_path": ["./src"],
+  "env": ".env"
+}
